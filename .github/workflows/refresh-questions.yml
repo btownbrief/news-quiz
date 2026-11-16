@@ -17,6 +17,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # lets the job start deploy.yml (pushes made with github.token never trigger it)
 
 env:
   SHEET_CSV_URL: "https://docs.google.com/spreadsheets/d/1GRGfAZ7yLtWotxz-W1Kk047LOGq7Qr53nwnKpN-wQCA/export?format=csv"
@@ -53,6 +54,8 @@ jobs:
           fi
 
       - name: Commit if changed
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "btown-brief-bot"
           git config user.email "actions@users.noreply.github.com"
@@ -62,4 +65,5 @@ jobs:
           else
             git commit -m "New quiz edition from Google Sheet"
             git push || (git pull --rebase && git push)
+            gh workflow run deploy.yml --ref main   # publish it
           fi
