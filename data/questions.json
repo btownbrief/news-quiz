@@ -1,60 +1,60 @@
 {
-  "edition": "2026-11-13",
+  "edition": "2026-11-16",
   "questions": [
     {
       "id": 1,
-      "q": "By what vote did the Burlington City Council confirm Anthony Geraci as police chief?",
+      "q": "How much did Burlington's new high school building cost?",
       "options": [
-        "8-4",
-        "9-3",
-        "10-2",
-        "12-0"
+        "$104 million",
+        "$154 million",
+        "$204 million",
+        "$254 million"
       ],
       "answer": 2
     },
     {
       "id": 2,
-      "q": "Who is giving Vermont Pub & Brewery's two bronze patio lions a new home?",
+      "q": "Where did Vermont National Guard soldiers spend nearly a year training members of Ukraine's armed forces?",
       "options": [
-        "Foam Brewers",
-        "Zero Gravity",
-        "Citizen Cider",
-        "The Alchemist"
-      ],
-      "answer": 3
-    },
-    {
-      "id": 3,
-      "q": "Before her Pearl Street storefront, where did Hong Yu sell her dumplings?",
-      "options": [
-        "A food truck on the waterfront",
-        "A cart on Church Street",
-        "A stand at the Old North End farmers market",
-        "A counter inside City Market"
+        "Poland",
+        "Germany",
+        "Romania",
+        "Lithuania"
       ],
       "answer": 1
     },
     {
-      "id": 4,
-      "q": "What will Vermont's minimum wage be on Jan. 1?",
+      "id": 3,
+      "q": "Vermont's extreme cold weather shelters will now open at what temperature?",
       "options": [
-        "$14.66 an hour",
-        "$14.75 an hour",
-        "$14.91 an hour",
-        "$15.10 an hour"
+        "0 degrees",
+        "20 degrees",
+        "10 degrees",
+        "32 degrees"
       ],
       "answer": 2
     },
     {
-      "id": 5,
-      "q": "Champ is one of how many mythical creatures on the 2027 USPS forever stamp series?",
+      "id": 4,
+      "q": "Which new hotel wanted to offer horse carriage rides in Winooski's Casavant Nature Preserve?",
       "options": [
-        "Five",
-        "Seven",
-        "Ten",
-        "Twelve"
+        "Hotel Champlain",
+        "The Harborvale",
+        "Hotel Vermont",
+        "Sugar House Hotel"
       ],
-      "answer": 0
+      "answer": 3
+    },
+    {
+      "id": 5,
+      "q": "About how many people is South Burlington expected to add over the next 25 years?",
+      "options": [
+        "Almost 1,000",
+        "Almost 3,000",
+        "Almost 7,500",
+        "Almost 12,000"
+      ],
+      "answer": 1
     }
   ]
 }
