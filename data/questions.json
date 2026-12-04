@@ -1,60 +1,60 @@
 {
-  "edition": "2026-11-16",
+  "edition": "2026-12-04",
   "questions": [
     {
       "id": 1,
-      "q": "How much did Burlington's new high school building cost?",
+      "q": "Where is the Wise Fool's Elliot Sion teaching his free Sephardic cooking classes?",
       "options": [
-        "$104 million",
-        "$154 million",
-        "$204 million",
-        "$254 million"
-      ],
-      "answer": 2
-    },
-    {
-      "id": 2,
-      "q": "Where did Vermont National Guard soldiers spend nearly a year training members of Ukraine's armed forces?",
-      "options": [
-        "Poland",
-        "Germany",
-        "Romania",
-        "Lithuania"
+        "The Fletcher Free Library",
+        "Ohavi Zedek synagogue",
+        "The Wise Fool's kitchen",
+        "Phoenix Books"
       ],
       "answer": 1
     },
     {
-      "id": 3,
-      "q": "Vermont's extreme cold weather shelters will now open at what temperature?",
+      "id": 2,
+      "q": "Starting Jan. 10, 2027, at least how many days a week must Vermont state employees work in person?",
       "options": [
-        "0 degrees",
-        "20 degrees",
-        "10 degrees",
-        "32 degrees"
+        "One",
+        "Two",
+        "Three",
+        "Five"
       ],
       "answer": 2
     },
     {
-      "id": 4,
-      "q": "Which new hotel wanted to offer horse carriage rides in Winooski's Casavant Nature Preserve?",
+      "id": 3,
+      "q": "How much have the Bove brothers already paid in vacant building fees on their closed Pearl Street restaurant?",
       "options": [
-        "Hotel Champlain",
-        "The Harborvale",
-        "Hotel Vermont",
-        "Sugar House Hotel"
+        "$2,500",
+        "$10,000",
+        "$20,000",
+        "$67,000"
+      ],
+      "answer": 1
+    },
+    {
+      "id": 4,
+      "q": "About how many spectators turned out for the World Cup's return to Killington over Thanksgiving weekend?",
+      "options": [
+        "12,000",
+        "18,250",
+        "80,000",
+        "36,250"
       ],
       "answer": 3
     },
     {
       "id": 5,
-      "q": "About how many people is South Burlington expected to add over the next 25 years?",
+      "q": "What is Café Mamajuana chef Maria Lara-Bregatta's one shared secret for her corn panqueques?",
       "options": [
-        "Almost 1,000",
-        "Almost 3,000",
-        "Almost 7,500",
-        "Almost 12,000"
+        "King Arthur flour",
+        "Vermont Creamery cultured butter",
+        "Cabot Creamery Greek yogurt",
+        "Lake Champlain Chocolates cocoa"
       ],
-      "answer": 1
+      "answer": 2
     }
   ]
 }
